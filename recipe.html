@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe request</title>
+</head>
+<body>
+    <main>
+        <header>
+            <h1>Hassan's Food Recipes</h1>
+            <p>This is a simple page where I write the food recipes for my meals</p>
+            <nav>
+                <ul>
+                    <li><a href="index.html" id="Home">Home</a></li>
+                    <li><a href="ingredient.html" id="Ingredients">Ingredients</a></li>
+                    <li><a href="recipe.html" id="Recipe">Recipe Request</a></li>
+                </ul>
+            </nav>
+        </header>
+        <section>
+            <h2>Recipe Request Form</h2> 
+            <Form action="/mailto:hassan@example.com?" method="post">
+                <p><input type="text" name="name" id="name" placeholder="Name..."></p>
+                <p><input type="text" name="rname" id="rname" placeholder="Recipe Name..."></p>
+                <p><input type="email" name="email" id="email" placeholder="Enter email..." required></p>
+                <p><input type="checkbox" name="single" id="single" title="category">
+                <input type="checkbox" name="family" id="family" title="category"></p>
+                <p><input type="radio" name="class" id="sclass" value="Simple" title="meal class">
+                <input type="radio" name="class" id="rclass" value="Restaurant" title="meal class">
+                <input type="radio" name="class" id="cclass" value="Cuisine" title="meal class"></p>
+                <p><select name="ingredients" id="ingredients" title="Ingredients">
+                    <option id="ingredient" value="rice">Rice</option>
+                    <option value="beans">Beans</option>
+                </select></p>
+                <p><textarea name="message" id="message" cols="30" rows="10" title="additional message">Additional Message</textarea></p>
+                <button type="submit" title="Get Recipe">Get Recipe</button>
+        </section>
+    </main>
+</body>
+</html>
